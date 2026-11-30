@@ -7,12 +7,16 @@ import { Note as NoteType } from "@/lib/notes/types";
 import { NotesDesktopPage } from "./notes-desktop-page";
 import { logger } from "@/lib/logger";
 import { FALLBACK_PUBLIC_NOTES } from "@/lib/notes/fallback-public-notes";
+import { siteConfig } from "@/config/site";
 
 // Enable ISR with a reasonable revalidation period for public notes
 export const revalidate = 86400; // 24 hours
 
 // Cached function to fetch a note by slug - eliminates duplicate fetches
 const getNote = cache(async (slug: string) => {
+  if (slug === "free-investor-list") {
+    return FALLBACK_PUBLIC_NOTES.find((note) => note.slug === slug) ?? null;
+  }
   const supabase = await createServerClient();
   if (!supabase) {
     logger.warn("notes/[slug]/getNote", "No Supabase client; using fallback note", { slug });
@@ -58,13 +62,13 @@ export async function generateStaticParams() {
       .eq("public", true);
     if (error) {
       logger.error("notes/[slug]/generateStaticParams", "notes select failed", error);
-      return [];
+      return [{ slug: "free-investor-list" }];
     }
-    if (!posts) return [];
-    return posts.map(({ slug }) => ({ slug }));
+    const slugs = new Set(["free-investor-list", ...(posts ?? []).map(({ slug }) => slug)]);
+    return [...slugs].map((slug) => ({ slug }));
   } catch (e) {
     logger.error("notes/[slug]/generateStaticParams", "generateStaticParams threw", e);
-    return [];
+    return [{ slug: "free-investor-list" }];
   }
 }
 
@@ -84,6 +88,20 @@ export async function generateMetadata({
 
   if (!note) {
     return { title: "Note not found" };
+  }
+
+  if (cleanSlug === "free-investor-list") {
+    return {
+      title: "Free Investor List · Ishita Srivastava",
+      description: "A free, unvetted list of 3,800+ early-stage AI investor email routes researched in November 2026.",
+      alternates: { canonical: `${siteConfig.url}/notes/free-investor-list` },
+      openGraph: {
+        title: "Free Investor List",
+        description: "3,800+ investor email routes. Free Google Sheet and direct CSV. Check each contact before emailing.",
+        url: `${siteConfig.url}/notes/free-investor-list`,
+        type: "article",
+      },
+    };
   }
 
   const title = note.title || "new note";

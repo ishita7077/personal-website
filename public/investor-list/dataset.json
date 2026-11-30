@@ -2,6 +2,7 @@
   "title": "Free Investor List",
   "version": "2026-11-30",
   "creator": "Ishita Srivastava",
+  "page_url": "https://ishitasrivastava.xyz/notes/free-investor-list",
   "description": "3,851 distinct investor email routes from a November 2026 Deep Agents research project. This is an unvetted contact list, not a verified census of recent AI cap tables.",
   "row_count": 3851,
   "columns": ["S.No.", "Name", "Fund", "Email"],

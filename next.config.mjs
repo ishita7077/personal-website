@@ -50,6 +50,8 @@ const nextConfig = {
     ];
 
     return [
+      // Keep links to the first release working, but open the note in the main app.
+      { source: "/investor-list", destination: "/notes/free-investor-list", permanent: true },
       // InterviewRoom trailing slash: normalize to /InterviewRoom
       { source: "/InterviewRoom/", destination: "/InterviewRoom", permanent: false },
       // Legacy note slugs redirect to /notes/*

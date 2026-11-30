@@ -12,7 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             .select('slug, created_at')
             .eq('public', true)
             .order('created_at', { ascending: false });
-        notesUrls = notes?.map((note) => ({
+        notesUrls = notes?.filter((note) => note.slug !== "free-investor-list").map((note) => ({
             url: `${process.env.NEXT_PUBLIC_SITE_URL || siteConfig.url}/notes/${note.slug}`,
             lastModified: new Date(note.created_at),
         })) || [];
@@ -24,7 +24,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return [
         { url: siteUrl, lastModified: new Date() },
         { url: `${siteUrl}/notes`, lastModified: new Date() },
-        { url: `${siteUrl}/investor-list`, lastModified: new Date("2026-11-30") },
+        { url: `${siteUrl}/notes/free-investor-list`, lastModified: new Date("2026-11-30") },
         ...notesUrls,
     ];
 }

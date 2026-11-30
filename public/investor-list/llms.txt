@@ -1,6 +1,6 @@
 # Free Investor List — Ishita Srivastava
 
-Human page: https://ishitasrivastava.xyz/investor-list
+Note in Ishita's Notes app: https://ishitasrivastava.xyz/notes/free-investor-list
 Google Sheet: https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/edit?usp=sharing
 Direct CSV: https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/export?format=csv&gid=0
 Dataset details: https://ishitasrivastava.xyz/investor-list/dataset.json

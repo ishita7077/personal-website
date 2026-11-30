@@ -12,6 +12,7 @@ import Sidebar from "./sidebar";
 import Note from "./note";
 
 const AUTHORITATIVE_FALLBACK_SLUGS = new Set([
+  "free-investor-list",
   "about-me",
   "interview-room",
   "my-journey",
@@ -25,13 +26,15 @@ function getAuthoritativeFallback(slug: string): NoteType | null {
 }
 
 function withRequiredFallbackNotes(notes: NoteType[]): NoteType[] {
-  const existingSlugs = new Set(notes.map((note) => note.slug));
+  const investorNote = getAuthoritativeFallback("free-investor-list");
+  const otherNotes = notes.filter((note) => note.slug !== "free-investor-list");
+  const existingSlugs = new Set(otherNotes.map((note) => note.slug));
   const requiredSlugs = ["fav-papers", "quick-links", "my-journey", "interview-room"];
   const missingNotes = requiredSlugs
     .map(getAuthoritativeFallback)
     .filter((note): note is NoteType => Boolean(note && !existingSlugs.has(note.slug)));
 
-  return [...missingNotes, ...notes];
+  return [...(investorNote ? [investorNote] : []), ...missingNotes, ...otherNotes];
 }
 
 interface NotesAppProps {

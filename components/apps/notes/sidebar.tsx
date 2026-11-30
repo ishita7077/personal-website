@@ -31,7 +31,7 @@ import { useFileMenu } from "@/lib/file-menu-context";
 import { createNote } from "@/lib/notes/create-note";
 
 const HIDDEN_PUBLIC_SLUGS = new Set(["on-repeat", "favorite-blogs", "bookmarks"]);
-const PINNED_NOTES_SEED_VERSION = "2";
+const PINNED_NOTES_SEED_VERSION = "3";
 
 const labels = {
   pinned: (
@@ -153,6 +153,7 @@ export default function Sidebar({
         notes
           .filter(
             (note) =>
+              note.slug === "free-investor-list" ||
               note.slug === "about-me" ||
               note.slug === "quick-links" ||
               note.slug === "fav-papers" ||
@@ -163,14 +164,14 @@ export default function Sidebar({
 
     if (
       localStorage.getItem("pinnedNotesSeedVersion") !== PINNED_NOTES_SEED_VERSION &&
-      notes.some((note) => note.slug === "fav-papers")
+      notes.some((note) => note.slug === "free-investor-list")
     ) {
-      initialPinnedNotes.add("fav-papers");
+      initialPinnedNotes.add("free-investor-list");
       localStorage.setItem("pinnedNotesSeedVersion", PINNED_NOTES_SEED_VERSION);
     }
 
     setPinnedNotes(initialPinnedNotes);
-    if (!storedPinnedNotes || initialPinnedNotes.has("fav-papers")) {
+    if (!storedPinnedNotes || initialPinnedNotes.has("free-investor-list")) {
       localStorage.setItem(
         "pinnedNotes",
         JSON.stringify(Array.from(initialPinnedNotes))
