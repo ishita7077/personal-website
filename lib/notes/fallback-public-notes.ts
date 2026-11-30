@@ -218,6 +218,7 @@ export const FALLBACK_PUBLIC_NOTES: Note[] = [
       "- **MindReader - EQ in AI** · [Open MindReader](https://mindreaderai.vercel.app/)",
       "- **GTA DataCity: San Francisco - playable SF coworking atlas** · [Open DataCity](https://datacity-pi.vercel.app/) · [Build note](https://ishita7077.substack.com/p/gta-datacity-san-francisco)",
       "- **Interview Room - timed video practice** · [Open Interview Room](https://www.ishitasrivastava.xyz/InterviewRoom)",
+      "- **Free Investor List** · [3,800+ early-stage AI investor email routes](/investor-list)",
       "- **Avail – $27M seed (Founders Fund)** · [Reuters](https://www.reuters.com/technology/peter-thiels-founders-fund-backs-27-mln-funding-avail-2024-02-26/)",
       "- **Avail – $43M Series A** · [The Block](https://www.theblock.co/post/298374/peter-thiel-founders-fund-series-a-avail)",
       "- **Hub71 crypto accelerator** · [Program overview](https://www.hub71.com/program/hub71-plus-digital-assets)",

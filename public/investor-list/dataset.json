@@ -1,0 +1,13 @@
+{
+  "title": "Free Investor List",
+  "version": "2026-11-30",
+  "creator": "Ishita Srivastava",
+  "description": "3,851 distinct investor email routes from a November 2026 Deep Agents research project. This is an unvetted contact list, not a verified census of recent AI cap tables.",
+  "row_count": 3851,
+  "columns": ["S.No.", "Name", "Fund", "Email"],
+  "sort_order": "Alphabetical by first name; serial numbers assigned after sorting",
+  "shared_inbox_name": "Team / shared inbox",
+  "sheet_url": "https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/edit?usp=sharing",
+  "csv_url": "https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/export?format=csv&gid=0",
+  "usage_note": "Verify identity, role, investing activity, email address, and applicable outreach rules before contacting anyone. The list does not establish successful delivery or current investor interest."
+}
