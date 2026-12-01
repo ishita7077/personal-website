@@ -169,7 +169,7 @@ export const FALLBACK_PUBLIC_NOTES: Note[] = [
     content: [
       "# Free Investor List",
       "",
-      "I made a list of 3,800+ investor email IDs with a Deep Agents project in November 2026. The search focused on early-stage AI investors, including recent AI cap tables. It’s unvetted, so check each contact before you email.",
+      "I made a list of 3,800+ investor email IDs with a Deep Agents project in November 2026. The search focused on early-stage AI investors, including recent AI cap tables.",
       "",
       "Cold investor outreach has a vv low conversion rate, but MOST founders outside San Francisco need a wide top of funnel. I wish I could pick the most “thesis-aligned VCs” for you, but in today’s frothy market I’d rather not pre-select. Everyone *can* invest in everything. Shoot your shot! Worst case, no reply.",
       "",
@@ -178,9 +178,6 @@ export const FALLBACK_PUBLIC_NOTES: Note[] = [
       "Nope, never. [The list is right here](https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/edit?usp=sharing). Also, it’s free.",
       "",
       "Share this in your founder circles. And if you’re a founder, obsess over every word in your cold email. My DMs are open for a quick review. I can put on my old VC hat.",
-      "",
-      "“I’m not throwing away MY shot!”  ",
-      "— Hamilton",
       "",
       "For agents: [CSV](https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/export?format=csv&gid=0) · [dataset details](/investor-list/dataset.json) · [plain-text guide](/investor-list/llms.txt)",
     ].join("\n"),
