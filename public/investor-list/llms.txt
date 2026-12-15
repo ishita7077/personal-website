@@ -5,6 +5,6 @@ Google Sheet: https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxlu
 Direct CSV: https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/export?format=csv&gid=0
 Dataset details: https://ishitasrivastava.xyz/investor-list/dataset.json
 
-The public Sheet has 3,851 rows and four columns: S.No., Name, Fund, Email. It is sorted alphabetically by first name. Shared or unattributed routes use "Team / shared inbox" as the name. One distinct email route appears in each row.
+The public Sheet has 4,351 rows and four columns: S.No., Name, Fund, Email. It is sorted alphabetically by first name. Shared or unattributed routes use "Team / shared inbox" as the name. One distinct email route appears in each row. The December 15 update added 500 routes, with 250 selected from each of two 4,000-address research batches.
 
 This is an unvetted research list. It does not prove that each contact invested in an early-stage AI company in the previous 12 months, is still at the listed fund, has a valid address, or received a delivered message. Check each row before use.
