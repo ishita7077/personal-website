@@ -169,7 +169,7 @@ export const FALLBACK_PUBLIC_NOTES: Note[] = [
     content: [
       "# Free Investor List",
       "",
-      "I made a list of 3,800+ investor email IDs with a Deep Agents project in November 2026. The search focused on early-stage AI investors, including recent AI cap tables.",
+      "I made a list of 4,351 investor email IDs through research in November and December 2026. The search focused on early-stage AI investors, including recent AI cap tables. I added 500 new addresses on December 15.",
       "",
       "Cold investor outreach has a vv low conversion rate, but MOST founders outside San Francisco need a wide top of funnel. I wish I could pick the most “thesis-aligned VCs” for you, but in today’s frothy market I’d rather not pre-select. Everyone *can* invest in everything. Shoot your shot! Worst case, no reply.",
       "",
@@ -243,7 +243,7 @@ export const FALLBACK_PUBLIC_NOTES: Note[] = [
       "- **MindReader - EQ in AI** · [Open MindReader](https://mindreaderai.vercel.app/)",
       "- **GTA DataCity: San Francisco - playable SF coworking atlas** · [Open DataCity](https://datacity-pi.vercel.app/) · [Build note](https://ishita7077.substack.com/p/gta-datacity-san-francisco)",
       "- **Interview Room - timed video practice** · [Open Interview Room](https://www.ishitasrivastava.xyz/InterviewRoom)",
-      "- **Free Investor List** · [3,800+ early-stage AI investor email routes](/notes/free-investor-list)",
+      "- **Free Investor List** · [4,351 early-stage AI investor email routes](/notes/free-investor-list)",
       "- **Avail – $27M seed (Founders Fund)** · [Reuters](https://www.reuters.com/technology/peter-thiels-founders-fund-backs-27-mln-funding-avail-2024-02-26/)",
       "- **Avail – $43M Series A** · [The Block](https://www.theblock.co/post/298374/peter-thiel-founders-fund-series-a-avail)",
       "- **Hub71 crypto accelerator** · [Program overview](https://www.hub71.com/program/hub71-plus-digital-assets)",
