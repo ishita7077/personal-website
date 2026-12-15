@@ -3,8 +3,8 @@
   "version": "2026-12-15",
   "creator": "Ishita Srivastava",
   "page_url": "https://ishitasrivastava.xyz/notes/free-investor-list",
-  "description": "4,351 distinct investor email routes compiled from November and December 2026 research, including 500 added on December 15. This is an unvetted contact list, not a verified census of recent AI cap tables.",
-  "row_count": 4351,
+  "description": "3,851 distinct investor email routes in the original Investor List tab, plus 500 addresses added on December 15 in a separate tab. This is unvetted research, not a verified census of recent AI cap tables.",
+  "row_count": 3851,
   "columns": [
     "S.No.",
     "Name",
@@ -15,5 +15,12 @@
   "shared_inbox_name": "Team / shared inbox",
   "sheet_url": "https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/edit?usp=sharing",
   "csv_url": "https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/export?format=csv&gid=0",
-  "usage_note": "Verify identity, role, investing activity, email address, and applicable outreach rules before contacting anyone. The list does not establish successful delivery or current investor interest."
+  "usage_note": "Verify identity, role, investing activity, email address, and applicable outreach rules before contacting anyone. The list does not establish successful delivery or current investor interest.",
+  "total_row_count": 4351,
+  "additional_tab": {
+    "name": "New 500 — Dec 15",
+    "row_count": 500,
+    "sheet_url": "https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/edit#gid=2049825263",
+    "csv_url": "https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/export?format=csv&gid=2049825263"
+  }
 }

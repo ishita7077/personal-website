@@ -93,11 +93,11 @@ export async function generateMetadata({
   if (cleanSlug === "free-investor-list") {
     return {
       title: "Free Investor List · Ishita Srivastava",
-      description: "A free, unvetted list of 4,351 early-stage AI investor email routes researched in November and December 2026.",
+      description: "A free, unvetted list of 3,800+ early-stage AI investor email routes researched in November 2026.",
       alternates: { canonical: `${siteConfig.url}/notes/free-investor-list` },
       openGraph: {
         title: "Free Investor List",
-        description: "4,351 investor email routes. Free Google Sheet and direct CSV. Check each contact before emailing.",
+        description: "3,800+ investor email routes. Free Google Sheet and direct CSV. Check each contact before emailing.",
         url: `${siteConfig.url}/notes/free-investor-list`,
         type: "article",
       },
