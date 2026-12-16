@@ -173,6 +173,8 @@ export const FALLBACK_PUBLIC_NOTES: Note[] = [
       "",
       "I've added [500 new addresses on December 15th](https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/edit#gid=2049825263).",
       "",
+      "I've added [555 new addresses on December 16th](https://docs.google.com/spreadsheets/d/104Tc39kpNb9mSqReCyo0nYTxludNB6BKjC_pJLWoE9M/edit#gid=1351839653).",
+      "",
       "Cold investor outreach has a vv low conversion rate, but MOST founders outside San Francisco need a wide top of funnel. I wish I could pick the most “thesis-aligned VCs” for you, but in today’s frothy market I’d rather not pre-select. Everyone *can* invest in everything. Shoot your shot! Worst case, no reply.",
       "",
       "“Comment LIST…”",
